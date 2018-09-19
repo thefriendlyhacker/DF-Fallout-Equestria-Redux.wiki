@@ -8,7 +8,7 @@ FoER is a huge and complex mod, so here are some guides to make it a little more
 
 [Early Game Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Early-Game-Guide) - Selecting an embark, choosing an embark loadout, and getting your Stable running
 
-[Weapons and Armor Guide]() - An in depth description of every weapon and armor piece available to your Stable 
+[Weapons and Armor Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Weapons-and-Armor-Guide) - An in depth description of every weapon and armor piece available to your Stable 
 
 [Magic and Arcane Industry Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Magic-and-the-Arcane-Industry) - A general overview of how magic, spellcasting and the arcane industries function
 
