@@ -2,7 +2,7 @@ Welcome to the wiki for the Fallout Equestria Redux total conversion mod for Dwa
 
 FoER is a huge and complex mod, so here are some guides to make it a little more aproachable:
 
-[Install Guide]() - How to install the mod, and what other files you need (included with the download at a text file)
+[Install Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Install-Guide) - How to install the mod, and what other files you need (included with the download at a text file)
 
 [Tips, Tricks and General Information]() - Various little tibbits that are important or don't slot in anywhere else
 
