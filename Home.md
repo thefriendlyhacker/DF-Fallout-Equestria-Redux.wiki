@@ -10,7 +10,7 @@ FoER is a huge and complex mod, so here are some guides to make it a little more
 
 [Weapons and Armor Guide]() - An in depth description of every weapon and armor piece available to your Stable 
 
-[Magic and Arcane Industry Guide]() - A general overview of how magic and the arcane industries function
+[Magic and Arcane Industry Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Magic-and-the-Arcane-Industry) - A general overview of how magic, spellcasting and the arcane industries function
 
 [Spellcasting Guide]() - A description of each spell and it's effects
 
