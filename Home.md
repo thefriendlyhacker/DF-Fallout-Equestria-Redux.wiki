@@ -6,7 +6,7 @@ FoER is a huge and complex mod, so here are some guides to make it a little more
 
 [Tips, Tricks and General Information](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Tips,-Tricks-and-General-Information) - Various little tibbits that are important or don't slot in anywhere else
 
-[Early Game Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Install-Guide) - Selecting an embark, choosing an embark loadout, and getting your Stable running
+[Early Game Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Early-Game-Guide) - Selecting an embark, choosing an embark loadout, and getting your Stable running
 
 [Weapons and Armor Guide]() - An in depth description of every weapon and armor piece available to your Stable 
 
