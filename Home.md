@@ -4,7 +4,7 @@ FoER is a huge and complex mod, so here are some guides to make it a little more
 
 [Install Guide](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Install-Guide) - How to install the mod, and what other files you need (included with the download at a text file)
 
-[Tips, Tricks and General Information]() - Various little tibbits that are important or don't slot in anywhere else
+[Tips, Tricks and General Information](https://github.com/thefriendlyhacker/DF-Fallout-Equestria-Redux/wiki/Tips,-Tricks-and-General-Information) - Various little tibbits that are important or don't slot in anywhere else
 
 [Early Game Guide]() - Selecting an embark, choosing an embark loadout, and getting your Stable running
 
