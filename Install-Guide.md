@@ -13,6 +13,7 @@ If you are using a graphics pack other than Phoebus, you will need to change the
 Oh, and consider downloading the [Dwarf Therapist](https://github.com/Dwarf-Therapist/Dwarf-Therapist/releases/tag/v41.0.2) utility.  It makes things like identifying spellcasters *much* easier, and can sort ponies by caste (i.e. separating unicorns from earth ponies).
 
 Using with TWBT
+
 If installing [Text will be Text](https://github.com/mifki/df-twbt) (TWBT) alongside Fallout Equestria Redux, follow the steps above, then copy the contents of the TWBT folder into your dwarf fortress installation, overwriting everything when prompted.  TWBT FoE has it's own init file, so if you are using a different graphics set, you will need to modify the new data/init/init.txt file as above.
 
 Because TWBT doesn't include an install guide, and is generally included with other mods instead of requiring separate installation, I am including an installation guide for TWBT, correct as of 03/09/2018.
