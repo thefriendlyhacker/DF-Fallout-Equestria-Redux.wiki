@@ -179,25 +179,25 @@ Made from a kinetic talisman and a Security Baton, this weapon has a staggeringl
 ## Non-Stable Weapons
 Some weapons are available to enemies only.
 
-Cleaver (Sword)
+### Cleaver (Sword)
 Slightly better than a knife at cutting, but completely inferior to the Machete.
 
-Slave Whip (Whip)
+### Slave Whip (Whip)
 This weapon is reasonably useful against ponies in or out of armor, but it lacks the crippling ability of conventional edged weapons, and it's ability to inflict non-lethal but debilitating wounds does little against ghouls or robots.  It isn't going to be of much use against large creatures, either.
 
-Scourge (Whip)
+### Scourge (Whip)
 This is a whip with slightly better penetration and worse velocity.  Otherwise it is pretty similar. 
 
-Flail (Whip)
+### Flail (Whip)
 Mediocre at inflicting blunt damage against unarmored targets.  Performs like a somewhat smaller Sledgehammer.
 
-Morning Star (Mace)
+### Morning Star (Mace)
 A ultra-low penetration, ultra-low contact area edged weapon. Extremely good at penetrating armor, not so good at inflicting lethal damage quickly, and its penetration is so low that it is going to struggle against anything larger than a pony.
 
-Spiked Mace (Mace)
+### Spiked Mace (Mace)
 A  blunt weapon with a very low contact area.  Not very good on the "killing things quickly" front.  Decent against armor though.
 
-Jagged Spear (Spear)
+### Jagged Spear (Spear)
 Better than the pitchfork, worse than the depleted lance or regular spear.
 
 ### Ranged weapons
@@ -279,3 +279,36 @@ A handgun with higher force and max velocity.  Has six shots before reloading, a
 
 ### Hunting Rifle (Markspony)
 A slightly more powerful combat rifle with a normal (slow) rate of fire and no special melee attack.  Notably, it uses Markspony instead of Gunner, so it lets you mix gunners and marksponies in the same squad, and can be used to train up your potential AMR users.  You definitely want to stick to AMRs for dedicated combat troops though - the rate of fire on these leaves something to be desired, and at least AMRs make up for _their_ poor rate of fire by being kickass.
+
+## Energy Weapons (for next release, disregard this for the moment)
+Energy weapons can be produced by your stable from the MAW or MWT prism forges.  Ammo can also be produced from those forges, or from the talisman forges.  All energy weapons can use all kinds of ammunition.  Pistol and Rifle sized weapons use the Specialist (Blowgun) skill, while heavy energy weapons use the Siege Gunner (Bow) skill
+
+Energy weapons are divided into two tiers, with three weapons in each tier (Pistol, Rifle, Heavy Weapon).
+Tier 1: Pulse Pistol, Pulse Rifle, Multi-pulsar
+Tier 2: Nova Pistol, Novasurge Rifle, Light Caster
+Pistol weapons in a tier are usable 1 handed by all civilized creatures, have 15 charges per magazine (3 for packs) and are generally the weakest firepower wise unless high grade ammo is used.  Rifle weapons are only wieldable in 1 hand by griffon sized creatures, have 30 charges (6 packs) per magazine, and have reasonable firepower.  Heavy Weapons have no magazine limits and can only be fired two handed by all civilized creature (or by two other grasping parts, like both of a unicorn's telekinetic graspers).
+
+Pulse weapons deal large amounts of damage to flesh-and-blood targets, but lack penetrating ability against armor.  When using low tier ammo, they also lack penetrating power, only inflicting bloody but shallow wounds which rarely hit anything vital.  They require a respectable supply of destruction gems to manufacture.
+
+Nova weapons perform much better against armor, while still providing devastating firepower.  They require large quantities of high grade destruction gems, as well as mid grade alteration gems.
+
+Ammunition is also divided in two tiers.  Each tier contains normal energy ammo, and "packs" of energy ammo that simulate an energy weapon expending multiple charges at once for increased firepower per shot, at the cost of reduced shots per magazine and a higher rate of ammunition expenditure.  
+Tier 1: Energy Cells, Energy Packs
+Tier 2: Micro-spark Cores, Micro-spark Clusters
+Energy Cells are extremely cheap (only requiring low grade gems and aluminum) but generally perform terribly, to the point where anything wearing steel armor can wade through massed energy weapons fire without issue.  Micro-spark Cores have similar production requirements to spark batteries i.e. they are reasonably easy to produce in small quantities, but require the constant output of several workshops to crank out in large volumes.  Micro-spark Cores generally perform far better against armored or large creatures.
+
+A third tier of weapons and ammo that requires star metal or it's alloys is also planned (Stellar Charge Cell/Pack, Lunar Blaster, Twilight Rifle and Solar Long Lance).
+
+### Pulse Pistol
+The cheapest, nastiest energy weapon available to your stable.  To put it bluntly, it is fairly trash against serious opposition.  Cheap to make though. Several robots mount one of these.
+Energy Cells - The weakest energy attack available, a pulse pistol loaded with energy cells inflicts shallow wounds on unarmored targets that may occasionally sever an artery or a nerve, but lack any sort of quick stopping power.  It is also stopped cold by any form of armor.
+Energy Packs - The same as Energy Cells, but it fires four shots in a fairly wide spread.  
+Micro-spark Cells - Fires a penetrating bolt with a low cross section.  Good at penetrating into vitals through iron armor, bad against steel or at inflicting immediately incapacitating wounds.
+Micro-spark Clusters - Now we are getting somewhere.  A pistol loaded with these can blow limbs off through iron armor.  Steel is still bad news, but the sheer force of each shot can inflict blunt damage to the target despite rigid steel armor. 
+
+### Pulse Rifle
+A bit more costly than the Pulse Pistol, this is a viable workhorse if your stable needs a low cost weapon that can handle most targets with the right ammunition.
+Energy Cells - 
+Energy Packs - 
+Micro-spark Cells - 
+Micro-spark Clusters -  
