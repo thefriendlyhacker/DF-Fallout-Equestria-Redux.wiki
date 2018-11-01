@@ -311,11 +311,11 @@ A bit more costly than the Pulse Pistol but still relatively affordable, this is
 Energy Cells - Fires low penetration blasts that are a little more powerful than the pulse pistol.  Does badly against armor initially, but it can tear iron or bronze armor apart in a few hits making it somewhat viable.  Steel still shuts it down hard.
 Energy Packs - Fires penetrating laser bolts that will usually punch through iron armor but still lack the power to get through steel. 
 Micro-spark Cells - The good news: each blast from this ammo type on a target wearing anything up to iron will blow limbs clean off or instantly kill via pulping.  The bad news: Steel _still_ hard counters this. 
-Micro-spark Clusters -  Turns the pulse rifle into a shotgun that throws a mix of 3 blasts and 3 bolts.  Devastating if it hits anything not wearing good armor.
+Micro-spark Clusters -  Turns the pulse rifle into a shotgun that throws a mix of 3 blasts and 3 bolts.  Devastating if it hits anything not wearing good armor.  It can break steel armor eventually, but don't depend on it.
 
 ### Multi-pulsar
 This is a heavy weapon, but it throws out more firepower than any other pulse weapon.  Fires extremely fast, but has a short delay every 15 shots (or 3 packs).
-Energy Cells - 
-Energy Packs - 
-Micro-spark Cells - 
-Micro-spark Clusters - 
+Energy Cells - Fires the same low penetration blasts as the pulse rifle, but at a much faster rate.
+Energy Packs - Fires much more potent blasts.  Their penetrating power is about the same, but they have a lot more force behind them - enough to mangle limbs through force transfer and throw pony sized creatures off their feet.  While it isn't amazingly effective against Steel, it is of some use backing up melee users.
+Micro-spark Cells - Fires the same blasts as the pulse rifle, but at a much faster rate.  Against lightly armored foes, this ammo type is devastating.  However, if you want to take on invaders in Steel Combat Armor, it is best to combine these into...
+Micro-spark Clusters - Throws a spread of 3 blasts that can knock power armored troops of their feet, or instantly pulp anything that isn't in Steel armor.  It will eventually pulp anything that _is_ in steel armor due to the sheer blunt force from each hit.
