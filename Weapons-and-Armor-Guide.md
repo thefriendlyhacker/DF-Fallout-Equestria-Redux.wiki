@@ -286,11 +286,11 @@ Energy weapons can be produced by your stable from the MAW or MWT prism forges. 
 Energy weapons are divided into two tiers, with three weapons in each tier (Pistol, Rifle, Heavy Weapon).
 Tier 1: Pulse Pistol, Pulse Rifle, Multi-pulsar
 Tier 2: Nova Pistol, Novasurge Rifle, Light Caster
-Pistol weapons in a tier are usable 1 handed by all civilized creatures, have 15 charges per magazine (3 for packs) and are generally the weakest firepower wise unless high grade ammo is used.  Rifle weapons are only wieldable in 1 hand by griffon sized creatures, have 30 charges (6 packs) per magazine, and have reasonable firepower.  Heavy Weapons have no magazine limits and can only be fired two handed by all civilized creature (or by two other grasping parts, like both of a unicorn's telekinetic graspers).
+Pistol weapons in a tier are usable 1 handed by all civilized creatures, have 15 charges per magazine (3 for packs) and are generally the weakest firepower wise unless high grade ammo is used.  Rifle weapons are only wieldable in 1 hand by griffon sized creatures, have 30 charges (6 packs) per magazine, and have reasonable firepower.  Heavy Weapons have no magazine limits and must be fired two handed by all civilized creature (or by two other grasping parts, like both of a unicorn's telekinetic graspers).
 
-Pulse weapons deal large amounts of damage to flesh-and-blood targets, but lack penetrating ability against armor.  When using low tier ammo, they also lack penetrating power, only inflicting bloody but shallow wounds which rarely hit anything vital.  They require a respectable supply of destruction gems to manufacture.
+Pulse weapons deal large amounts of damage to flesh-and-blood targets, but lack penetrating ability against armor.  When using low tier ammo, they also lack penetrating power, only inflicting bloody but shallow wounds which rarely hit anything vital.  They require a respectable supply of destruction gems to manufacture, and require the pulse energy weapon schematic.
 
-Nova weapons perform much better against armor, while still providing devastating firepower.  They require large quantities of high grade destruction gems, as well as mid grade alteration gems.
+Nova weapons perform much better against armor, while still providing devastating firepower.  They require large quantities of high grade destruction gems, as well as mid grade alteration gems and the nova energy weapon schematic.
 
 Ammunition is also divided in two tiers.  Each tier contains normal energy ammo, and "packs" of energy ammo that simulate an energy weapon expending multiple charges at once for increased firepower per shot, at the cost of reduced shots per magazine and a higher rate of ammunition expenditure.  
 Tier 1: Energy Cells, Energy Packs
@@ -307,8 +307,15 @@ Micro-spark Cells - Fires a penetrating bolt with a low cross section.  Good at 
 Micro-spark Clusters - Now we are getting somewhere.  A pistol loaded with these can blow limbs off through iron armor.  Steel is still bad news, but the sheer force of each shot can inflict blunt damage to the target despite rigid steel armor. 
 
 ### Pulse Rifle
-A bit more costly than the Pulse Pistol, this is a viable workhorse if your stable needs a low cost weapon that can handle most targets with the right ammunition.
+A bit more costly than the Pulse Pistol but still relatively affordable, this is a viable workhorse if your stable needs a low cost weapon that can handle most targets with the right ammunition.
+Energy Cells - Fires low penetration blasts that are a little more powerful than the pulse pistol.  Does badly against armor initially, but it can tear iron or bronze armor apart in a few hits making it somewhat viable.  Steel still shuts it down hard.
+Energy Packs - Fires penetrating laser bolts that will usually punch through iron armor but still lack the power to get through steel. 
+Micro-spark Cells - The good news: each blast from this ammo type on a target wearing anything up to iron will blow limbs clean off or instantly kill via pulping.  The bad news: Steel _still_ hard counters this. 
+Micro-spark Clusters -  Turns the pulse rifle into a shotgun that throws a mix of 3 blasts and 3 bolts.  Devastating if it hits anything not wearing good armor.
+
+### Multi-pulsar
+This is a heavy weapon, but it throws out more firepower than any other pulse weapon.  Fires extremely fast, but has a short delay every 15 shots (or 3 packs).
 Energy Cells - 
 Energy Packs - 
 Micro-spark Cells - 
-Micro-spark Clusters -  
+Micro-spark Clusters - 
