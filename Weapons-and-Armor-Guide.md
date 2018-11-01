@@ -326,3 +326,10 @@ Energy Cells - These blasts have literally no penetrating capability, but the sh
 Energy Packs - Good news.  Steel does _not_ stop this.  These shallow penetrating blasts aren't quite as devastating as the pulse rifle against unarmored targets, but they lose almost no effectiveness against targets wearing steel armor.
 Micro-spark Cores - These deeply penetrating bolts of plasma can punch through steel plate and inflict critical wounds, but, like conventional firearms, they only kill if they hit something vital.
 Micro-spark Packs - Fires a piercing bolt that behaves like a little mini ballista bolt.  Inflicts surprisingly large amounts of damage, doesn't give a damn about steel armor, and stray shots will turn trees to splinters.  Awesome.
+
+### Novasurge Rifle
+For well established stables, this is your go-to techslinger armament.  Does not give a damn about steel armor, inflicts horrific wounds and has enough force behind each hit to throw its victims around.  It doesn't come cheap, however.
+Energy Cells - Fires low penetration blasts that will throw targets around and pulp limbs.  Not quite powerful enough to blow limbs clean off, however.
+Energy Packs - Fires a spread of 8 energy bolts in a cone.  As usual, the wounding ability of each bolt isn't spectacular, but the sheer weight of fire will shred anything in very little time.  The knockback power of each bolt is pretty nifty too.
+Micro-spark Cores - The gold standard of energy weapons.  Blows limbs off. Goes through Steel armor like a can opener. Can penetrate deep enough to hit vitals against most targets.  Load it, unload it at everything that looks at your stable funny, cherish it.
+Micro-spark Clusters - Fairly similar to the shots fired by single Cores, but these ones pierce.  Possibly a little excessive, but hey, there is no kill like overkill.
