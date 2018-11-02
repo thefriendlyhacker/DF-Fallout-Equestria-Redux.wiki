@@ -301,35 +301,35 @@ A third tier of weapons and ammo that requires star metal or it's alloys is also
 
 ### Pulse Pistol
 The cheapest, nastiest energy weapon available to your stable.  To put it bluntly, it is fairly trash against serious opposition.  Cheap to make though. Several robots mount one of these.
-Energy Cells - The weakest energy attack available, a pulse pistol loaded with energy cells inflicts shallow wounds on unarmored targets that may occasionally sever an artery or a nerve, but lack any sort of quick stopping power.  It is also stopped cold by any form of armor.
-Energy Packs - The same as Energy Cells, but it fires four shots in a fairly wide spread.  
-Micro-spark Cores - Fires a penetrating bolt with a low cross section.  Good at penetrating into vitals through iron armor, bad against steel or at inflicting immediately incapacitating wounds.
-Micro-spark Clusters - Now we are getting somewhere.  A pistol loaded with these can blow limbs off through iron armor.  Steel is still bad news, but the sheer force of each shot can inflict blunt damage to the target despite rigid steel armor. 
+* Energy Cells - The weakest energy attack available, a pulse pistol loaded with energy cells inflicts shallow wounds on unarmored targets that may occasionally sever an artery or a nerve, but lack any sort of quick stopping power.  It is also stopped cold by any form of armor.
+* Energy Packs - The same as Energy Cells, but it fires four shots in a fairly wide spread.  
+* Micro-spark Cores - Fires a penetrating bolt with a low cross section.  Good at penetrating into vitals through iron armor, bad against steel or at inflicting immediately incapacitating wounds.
+* Micro-spark Clusters - Now we are getting somewhere.  A pistol loaded with these can blow limbs off through iron armor.  Steel is still bad news, but the sheer force of each shot can inflict blunt damage to the target despite rigid steel armor. 
 
 ### Pulse Rifle
 A bit more costly than the Pulse Pistol but still relatively affordable, this is a viable workhorse if your stable needs a low cost weapon that can handle most targets with the right ammunition.
-Energy Cells - Fires low penetration blasts that are a little more powerful than the pulse pistol.  Does badly against armor initially, but it can tear iron or bronze armor apart in a few hits making it somewhat viable.  Steel still shuts it down hard.
-Energy Packs - Fires penetrating laser bolts that will usually punch through iron armor but still lack the power to get through steel. 
-Micro-spark Cores - The good news: each blast from this ammo type on a target wearing anything up to iron will blow limbs clean off or instantly kill via pulping.  The bad news: Steel _still_ hard counters this. 
-Micro-spark Clusters -  Turns the pulse rifle into a shotgun that throws a mix of 3 blasts and 3 bolts.  Devastating if it hits anything not wearing good armor.  It can break steel armor eventually, but don't depend on it.
+* Energy Cells - Fires low penetration blasts that are a little more powerful than the pulse pistol.  Does badly against armor initially, but it can tear iron or bronze armor apart in a few hits making it somewhat viable.  Steel still shuts it down hard.
+* Energy Packs - Fires penetrating laser bolts that will usually punch through iron armor but still lack the power to get through steel. 
+* Micro-spark Cores - The good news: each blast from this ammo type on a target wearing anything up to iron will blow limbs clean off or instantly kill via pulping.  The bad news: Steel _still_ hard counters this. 
+* Micro-spark Clusters -  Turns the pulse rifle into a shotgun that throws a mix of 3 blasts and 3 bolts.  Devastating if it hits anything not wearing good armor.  It can break steel armor eventually, but don't depend on it.
 
 ### Multi-pulsar
 This is a heavy weapon, but it throws out more firepower than any other pulse weapon.  Fires extremely fast, but has a short delay every 15 shots (or 3 packs).
-Energy Cells - Fires the same low penetration blasts as the pulse rifle, but at a much faster rate.
-Energy Packs - Fires much more potent blasts.  Their penetrating power is about the same, but they have a lot more force behind them - enough to mangle limbs through force transfer and throw pony sized creatures off their feet.  While it isn't amazingly effective against Steel, it is of some use backing up melee users.
-Micro-spark Cores - Fires the same blasts as the pulse rifle, but at a much faster rate.  Against lightly armored foes, this ammo type is devastating.  However, if you want to take on invaders in Steel Combat Armor, it is best to combine these into...
-Micro-spark Clusters - Throws a spread of 3 blasts that can knock power armored troops of their feet, or instantly pulp anything that isn't in Steel armor.  It will eventually pulp anything that _is_ in steel armor due to the sheer blunt force from each hit.
+* Energy Cells - Fires the same low penetration blasts as the pulse rifle, but at a much faster rate.
+* Energy Packs - Fires much more potent blasts.  Their penetrating power is about the same, but they have a lot more force behind them - enough to mangle limbs through force transfer and throw pony sized creatures off their feet.  While it isn't amazingly effective against Steel, it is of some use backing up melee users.
+* Micro-spark Cores - Fires the same blasts as the pulse rifle, but at a much faster rate.  Against lightly armored foes, this ammo type is devastating.  However, if you want to take on invaders in Steel Combat Armor, it is best to combine these into...
+* Micro-spark Clusters - Throws a spread of 3 blasts that can knock power armored troops of their feet, or instantly pulp anything that isn't in Steel armor.  It will eventually pulp anything that _is_ in steel armor due to the sheer blunt force from each hit.
 
 ### Nova Pistol
-The cheapest Nova weapon available, the nova pistol is the first weapon that can penetrate through steel armor.  Fairly effective for what it is.
-Energy Cells - These blasts have literally no penetrating capability, but the sheer force of each shot can pulp body parts.  Useless against armor, though.
-Energy Packs - Good news.  Steel does _not_ stop this.  These shallow penetrating blasts aren't quite as devastating as the pulse rifle against unarmored targets, but they lose almost no effectiveness against targets wearing steel armor.
-Micro-spark Cores - These deeply penetrating bolts of plasma can punch through steel plate and inflict critical wounds, but, like conventional firearms, they only kill if they hit something vital.
-Micro-spark Packs - Fires a piercing bolt that behaves like a little mini ballista bolt.  Inflicts surprisingly large amounts of damage, doesn't give a damn about steel armor, and stray shots will turn trees to splinters.  Awesome.
+The cheapest Nova weapon available, the nova pistol is the first weapon that can penetrate through steel armor.  Fairly effective for what it is, which is a souped up backup weapon.
+* Energy Cells - These blasts have literally no penetrating capability, but the sheer force of each shot can pulp body parts.  Useless against armor, though.
+* Energy Packs - Good news.  Steel does _not_ stop this.  These shallow penetrating blasts aren't quite as devastating as the pulse rifle against unarmored targets, but they lose almost no effectiveness against targets wearing steel armor.
+* Micro-spark Cores - These deeply penetrating bolts of plasma can punch through steel plate and inflict critical wounds, but, like conventional firearms, they only kill if they hit something vital.
+* Micro-spark Packs - Fires a piercing bolt that behaves like a little mini ballista bolt.  Inflicts surprisingly large amounts of damage, doesn't give a damn about steel armor, and stray shots will turn trees to splinters.  Awesome.
 
 ### Novasurge Rifle
 For well established stables, this is your go-to techslinger armament.  Does not give a damn about steel armor, inflicts horrific wounds and has enough force behind each hit to throw its victims around.  It doesn't come cheap, however.
-Energy Cells - Fires low penetration blasts that will throw targets around and pulp limbs.  Not quite powerful enough to blow limbs clean off, however.
-Energy Packs - Fires a spread of 8 energy bolts in a cone.  As usual, the wounding ability of each bolt isn't spectacular, but the sheer weight of fire will shred anything in very little time.  The knockback power of each bolt is pretty nifty too.
-Micro-spark Cores - The gold standard of energy weapons.  Blows limbs off. Goes through Steel armor like a can opener. Can penetrate deep enough to hit vitals against most targets.  Load it, unload it at everything that looks at your stable funny, cherish it.
-Micro-spark Clusters - Fairly similar to the shots fired by single Cores, but these ones pierce.  Possibly a little excessive, but hey, there is no kill like overkill.
+* Energy Cells - Fires low penetration blasts that will throw targets around and pulp limbs.  Not quite powerful enough to blow limbs clean off, however.
+* Energy Packs - Fires a spread of 8 energy bolts in a cone.  As usual, the wounding ability of each bolt isn't spectacular, but the sheer weight of fire will shred anything in very little time.  The knockback power of each bolt is pretty nifty too.
+* Micro-spark Cores - The gold standard of energy weapons.  Blows limbs off. Goes through Steel armor like a can opener. Can penetrate deep enough to hit vitals against most targets.  Load it, unload it at everything that looks at your stable funny, cherish it.
+* Micro-spark Clusters - Fairly similar to the shots fired by single Cores, but these ones pierce.  Possibly a little excessive, but hey, there is no kill like overkill.
