@@ -81,7 +81,7 @@ Some armor and clothing is not available to your stables and can only be looted 
 Only has 50% coverage.  It can be slipped in underneath a helmet, but you will have to forgo gas masks/dash inhalers.
 
 ### Headwrap
-Has 80% coverage and can slip in under a helmet.  Gas Masks are easy enough to get that they are probably going to all your serious combat squads, and it isn't that hard to upgrade gas masks to dash inhalers, so not being able to make headwraps isn't a huge deal.
+Has 80% coverage and can slip in under a helmet.  Competes with the same slot as the Gas Mask.  Gas Masks are easy enough to get that they are probably going to all your serious combat squads, and it isn't that hard to upgrade gas masks to dash inhalers, so not being able to make headwraps isn't a huge deal.
 
 ### Slave Collar
 Does virtually nothing armor wise (10% coverage).
@@ -105,13 +105,13 @@ Coverage is atrocious (30-40%).  Leave this for raiders, and then murder them an
 Worse than normal/light horseshoes.
 
 # Melee Weapons
-Yes, in a world of firearms, hitting ponies with a stick (optionally sharpened) is a viable tactic.  Non-AMR firearms struggle against full body steel armor, so you will still get mileage out of melee weapons.
+Yes, in a world of firearms, hitting ponies with a stick (optionally sharpened) is a viable tactic.  Non-AMR, non energy firearms struggle against full body steel armor, so you will still get mileage out of melee weapons.
 
 ## Basic Melee Weapons
 Immediately, your stables has access to the following weapons.
 
 ### Security Baton (Mace)
-A fairly light, fast swinging weapon that inflicts bludgeoning damage over a wide contact area. Effective against lightly armored targets, but somewhat inadequate against armored ones.  Very unskilled ponies may struggle to hurt anything at all beyond bruising. Can be upgraded into a Force Baton using a kinetic talisman.  As usual with bludgeoning weapons, it is fairly mediocre at everything but bad at very little besides inflicting penetrating into megabeasts. It does make a pretty good mess of reanimating undead in skilled hands, though.
+A fairly light, fast swinging weapon that inflicts bludgeoning damage over a wide contact area. Effective against lightly armored targets, but somewhat inadequate against armored ones.  Very unskilled ponies may struggle to hurt anything at all beyond bruising. Can be upgraded into a Force Baton using a kinetic talisman.  As usual with bludgeoning weapons, it is fairly mediocre at everything but bad at very little besides penetrating the vitals of megabeasts. It does make a pretty good mess of reanimating undead in skilled hands, though.
 
 ### Sledge Hammer (Hammer)
 A heavy, slow swinging hammer that inflicts bludgeoning damage over a small contact area.  Better for killing armored targets than the baton, inefficient and slow for killing unarmored ones.  Can be upgraded into a Kinetic Sledgehammer using a kinetic talisman.
@@ -234,7 +234,7 @@ With schematics or more complicated industry chains, you can acquire the followi
 ### Anti-Machine Rifle aka AMR (Markspony)
 In two words, utterly devastating.  This 20mm anti material rifle is your go-to for ranged anti robot, ranger or unity work.  Against mere mortal ponies, it can even pulp torsoes and sever limbs. Only Star Metal and its alloys can provide any sort of protection against this beast when using non-explosive ammo.  Requires a schematic, 3 steel and 2 clear lenses from the gemcutting station, so mass production is definitely non-trivial. Oh, and it is REALLY heavy.  But hey, nobody said overwhelming firepower came cheap. 
 
-You have two options with regards to AMR ammo - normal or explosive.  Normal large ammo doesn't sever limbs reliably, but it penetrates pretty much anything.  This is the ammo of choice for well armored or large targets, but it won't consistently kill or cripple small unarmored targets in a single hit.  Explosive ammo will sever limbs or pulp torsoes every time it hits an unarmored pony, but steel combat armor or power armor will consistently stop explosive rounds from inflicting lethal damage.  On the bright side, the sheer force of each hit can throw a steel ranger back a couple of squares, which makes it very effective as a support weapon for melee squads despite it's inability to do more than knock armored troops off their feet and stun them.
+You have two options with regards to AMR ammo - normal or explosive.  Normal large ammo doesn't sever limbs reliably, but it penetrates pretty much anything you are likely to face.  This is the ammo of choice for well armored or large targets, but it won't consistently kill or cripple small unarmored targets in a single hit.  Explosive ammo will sever limbs or pulp torsoes every time it hits an unarmored pony, but steel combat armor or power armor will consistently stop explosive rounds from inflicting lethal damage.  On the bright side, the sheer force of each hit can throw a steel ranger back a couple of squares, which makes it very effective as a support weapon for melee squads despite it's inability to do more than knock armored troops off their feet and stun them.
 
 ### Chainsaw Rifle (Gunner/Axe)
 
@@ -284,8 +284,8 @@ A slightly more powerful combat rifle with a normal (slow) rate of fire and no s
 Energy weapons can be produced by your stable from the MAW or MWT prism forges.  Ammo can also be produced from those forges, or from the talisman forges.  All energy weapons can use all kinds of ammunition.  Pistol and Rifle sized weapons use the Specialist (Blowgun) skill, while heavy energy weapons use the Siege Gunner (Bow) skill
 
 Energy weapons are divided into two tiers, with three weapons in each tier (Pistol, Rifle, Heavy Weapon).
-Tier 1: Pulse Pistol, Pulse Rifle, Multi-pulsar
-Tier 2: Nova Pistol, Novasurge Rifle, Light Caster
+* Tier 1: Pulse Pistol, Pulse Rifle, Multi-pulsar
+* Tier 2: Nova Pistol, Novasurge Rifle, Light Caster
 Pistol weapons in a tier are usable 1 handed by all civilized creatures, have 15 charges per magazine (3 for packs) and are generally the weakest firepower wise unless high grade ammo is used.  Rifle weapons are only wieldable in 1 hand by griffon sized creatures, have 30 charges (6 packs) per magazine, and have reasonable firepower.  Heavy Weapons have no magazine limits and must be fired two handed by all civilized creature (or by two other grasping parts, like both of a unicorn's telekinetic graspers).
 
 Pulse weapons deal large amounts of damage to flesh-and-blood targets, but lack penetrating ability against armor.  When using low tier ammo, they also lack penetrating power, only inflicting bloody but shallow wounds which rarely hit anything vital.  They require a respectable supply of destruction gems to manufacture, and require the pulse energy weapon schematic.
@@ -293,8 +293,8 @@ Pulse weapons deal large amounts of damage to flesh-and-blood targets, but lack 
 Nova weapons perform much better against armor, while still providing devastating firepower.  They require large quantities of high grade destruction gems, as well as mid grade alteration gems and the nova energy weapon schematic.
 
 Ammunition is also divided in two tiers.  Each tier contains normal energy ammo, and "packs" of energy ammo that simulate an energy weapon expending multiple charges at once for increased firepower per shot, at the cost of reduced shots per magazine and a higher rate of ammunition expenditure.  
-Tier 1: Energy Cells, Energy Packs
-Tier 2: Micro-spark Cores, Micro-spark Clusters
+* Tier 1: Energy Cells, Energy Packs
+* Tier 2: Micro-spark Cores, Micro-spark Clusters
 Energy Cells are extremely cheap (only requiring low grade gems and aluminum) but generally perform terribly, to the point where anything wearing steel armor can wade through massed energy weapons fire without issue.  Micro-spark Cores have similar production requirements to spark batteries i.e. they are reasonably easy to produce in small quantities, but require the constant output of several workshops to crank out in large volumes.  Micro-spark Cores generally perform far better against armored or large creatures.
 
 A third tier of weapons and ammo that requires star metal or it's alloys is also planned (Stellar Charge Cell/Pack, Lunar Blaster, Twilight Rifle and Solar Long Lance).
