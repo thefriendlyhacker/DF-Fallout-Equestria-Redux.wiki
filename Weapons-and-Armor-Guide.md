@@ -333,3 +333,10 @@ For well established stables, this is your go-to techslinger armament.  Does not
 * Energy Packs - Fires a spread of 8 energy bolts in a cone.  As usual, the wounding ability of each bolt isn't spectacular, but the sheer weight of fire will shred anything in very little time.  The knockback power of each bolt is pretty nifty too.
 * Micro-spark Cores - The gold standard of energy weapons.  Blows limbs off. Goes through Steel armor like a can opener. Can penetrate deep enough to hit vitals against most targets.  Load it, unload it at everything that looks at your stable funny, cherish it.
 * Micro-spark Clusters - Fairly similar to the shots fired by single Cores, but these ones pierce.  Possibly a little excessive, but hey, there is no kill like overkill.
+
+### Light Caster
+The downside to this nifty weapon is that it is horrifically expensive and heavy.  The upside is that it is extremely ammo efficient, and high end ammo gives it an insane amount of firepower.
+* Energy Cells - Even the crappiest ammo gives this weapon firepower equivalent to a novasurge rifle loaded with Micro-Spark Cores - energy blasts that will blow off limbs through steel armor.  
+* Energy Packs - fires half a dozen low penetration blasts with each shot.  
+* Micro-spark Cores - Similar to the novasurge rifle loaded with clusters, this ammo gives the light caster the ability to pierce through targets.  Kicks ass
+* Micro-spark Clusters - Throws 8 plasma blasts in a cone during each attack.  Will wreck almost anything.
